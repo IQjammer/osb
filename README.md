@@ -8,7 +8,7 @@ A TUI osu!speed benchmark
 
 ### Usage
 ```sh
-git clone [https://github.com/IQjammer/osb/](https://github.com/IQjammer/osb/)
+git clone https://github.com/IQjammer/osb/
 cd osb
 cargo build --release
 ./target/release/osb
